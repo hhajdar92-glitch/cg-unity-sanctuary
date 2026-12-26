@@ -11,11 +11,10 @@
 Sanctuary is an interactive 3D Unity (URP, Linear color space) scene where the player leaves a cabin, explores paths to collect two seal stones, toggles day/night and camera views, and opens the temple gate. The project demonstrates core computer graphics concepts including transformations, procedural geometry, spline motion, custom shaders, lighting/probes, and real-time interaction.
 
 ## Screenshots & GIF
-![Screenshot 1](docs/media/Screenshot%202026-12-26%20180128.png)
-![Screenshot 2](docs/media/Screenshot%202026-12-26%20180055.png)
-![Screenshot 3](docs/media/Screenshot%202026-12-26%20175948.png)
-![Gameplay GIF](docs/media/gameplay.gif)
-
+![Screenshot 1](Screenshot%202026-12-26%20180128.png)
+![Screenshot 2](Screenshot%202026-12-26%20180055.png)
+![Screenshot 3](Screenshot%202026-12-26%20175948.png)
+![Gameplay GIF](gameplay.gif)
 
 ## Controls
 - **Move / Jump:** `WASD` / Arrow Keys, `Space`
